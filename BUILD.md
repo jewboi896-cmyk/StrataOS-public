@@ -9,7 +9,7 @@
 ```bash
 # Clone the public milestone mirror
 git clone https://github.com/jewboi896-cmyk/StrataOS-public
-cd StrataOS
+cd StrataOS-public
 
 # Compile using specific algorithmic flags (Example)
 make VMM_ALGO=buddy_allocator iso
