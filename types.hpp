@@ -15,6 +15,7 @@
 // for the bit cast in the MAKE_STATUS method defined later in this file
 #include <bit>
 
+static_assert(__cplusplus >= 202002L, "StrataOS requires C++20 or later to be installed on the target machine.")
 
 namespace strata::types {
    namespace core {
