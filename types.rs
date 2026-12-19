@@ -21,6 +21,11 @@ mod strataOS_types {
     pub type Nnptr = NonNull<c_void>;
     // A zero sized marker type for a null pointer
     #[repr(C)] pub struct Nptr;
+    
+    // A non-mutable C-ABI compatible null ptr type
+    pub type NMCNullPtr = *const c_void;
+    // the mutable version
+    pub type MCNullPtr = *mut c_void;
   }
 
   // Expose them
