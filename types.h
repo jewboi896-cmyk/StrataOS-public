@@ -8,6 +8,11 @@
 
 #include <uchar.h>
 
+// compiler version check - requires C23 or later
+#if !defined(__STDC_VERSION__) || __STDC_VERSION__ < 202311L
+#error "StrataOS requires C23 or later to be installed on the target machine"
+#endif
+
 // Core and Null Definitions
 typedef void VOID;
 typedef void* PVOID;
