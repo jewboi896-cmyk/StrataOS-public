@@ -15,6 +15,9 @@
 // for the bit cast in the MAKE_STATUS method defined later in this file
 #include <bit>
 
+// for the nullptr_t 
+#include <cstddef>
+
 static_assert(__cplusplus >= 202002L, "StrataOS requires C++20 or later to be installed on the target machine.")
 
 namespace strata::types {
@@ -22,7 +25,7 @@ namespace strata::types {
       // Core and Null Definitions
       using VOID = void;
       using PVOID = void*;
-      using NPTR = decltype(nullptr);
+      using NPTR = std::nullptr_t;
       
       // class for a non-null pointer as C++ doesnt have a built-in type and i think it would be generally easier 
       // to be able to distinguish explicitly these sorts of things
@@ -36,7 +39,9 @@ namespace strata::types {
       };
       
       using NNPTR = NonNull<void>;
-      
+
+      // never pass OPTNPTR directly across ABI, use a raw ptr with nullptr or a class wrapper that stores nullptr for the 
+      // empty case
       using OPTNPTR = std::optional<NNPTR>;
    }
 
