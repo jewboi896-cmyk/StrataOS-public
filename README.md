@@ -28,7 +28,7 @@
 
 > **Important**: This project is in its early architectural planning phases. 
 > 
-> I (the only dev) am currently in college focusing heavily on career and internship preparation. I graduate in 2029. Consequently, active logic commits will not begin for a few years at the earliest and none before 2029. Do not open PRs or Issues at this time. Discussions are welcome. Thank you for your understanding. 
+> I (the only dev) am currently in college focusing heavily on career and internship preparation. I graduate in 2029. Consequently, only the most basic code is in here at the moment (the type definition files and a Makefile). Do not open PRs or Issues at this time. Discussions are welcome. Thank you for your understanding. 
 > 
 > Additionally, **this repository is a public mirror** meant for tracking stable milestones. Daily active development occurs entirely inside a private workspace and will be pushed here only when major checkpoints are cleared. Nobody is permitted to use the private repo at any time unless I specifically give you access/permission to do so (as in you want to be a part of the core dev team).
 >
