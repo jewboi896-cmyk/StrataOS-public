@@ -21,7 +21,8 @@ mod strataOS_types {
     pub type Nnptr = NonNull<c_void>;
     // A zero sized marker type for a null pointer
     #[repr(C)] pub struct Nptr;
-    
+
+    // Neither of these are a direct equivalent to C++ nullptr type because Rust doesnt have a null representation built in
     // A non-mutable C-ABI compatible null ptr type
     pub type NMCNullPtr = *const c_void;
     // the mutable version
