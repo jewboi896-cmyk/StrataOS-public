@@ -110,6 +110,11 @@ typedef intptr_t* PIPTR;
 // This also makes the FFI easier between C and the other languages in this OS
 typedef char* NSTR; // narrow
 typedef char** PNSTR;
+// Note: char8_t isnt the same as Rust's u8* or C++ char8_t so cast at the border if/when needed
+typedef char8_t* U8STR;
+typedef char8_t** PU8STR;
+typedef const char8_t* CU8STR;
+typedef const char8_t** PCU8STR;
 typedef const char* CNSTR; // const narrow
 typedef const char** PCNSTR;
 typedef char16_t* WSTR; // wide
