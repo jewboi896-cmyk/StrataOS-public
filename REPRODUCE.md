@@ -11,8 +11,8 @@ these toolchains will become locked for a time.):
 | C++ | C++23 | drivers, networking, etc |
 | Zig | 0.17.1 | Will not be used until at least 1.0 release and confirmed solid freestanding support |
 | Odin | dev-2026-12 | Same as Zig above |
-| C3 | 0.8.6 | Same as both Zig and Odin |
-| Go | 1.27.4 | Networking middleman, user-space apps, etc |
+| C3 | 0.8.7 | Same as both Zig and Odin |
+| Go | 1.27.5 | Networking middleman, user-space apps, etc |
 
 Anyone is free to open PRs expanding the containerization infrastructure but just like adding another build system, 
 you will be solely responsible for building, testing, deploying, and maintaining it. I will not help you.
