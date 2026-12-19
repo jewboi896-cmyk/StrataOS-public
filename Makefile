@@ -194,7 +194,7 @@ iso: kernel directories
     mkdir -p "$(ISO_STAGING_DIRECTORY)/boot/limine"
 
     cp "$(KERNEL_ELF)" "$(ISO_STAGING_DIRECTORY)/boot/kernel.elf"
-    cp "$(LIMINE_CONFIG)" "S(ISO_STAGING_DIRECTORY)/limine.conf"
+    cp "$(LIMINE_CONFIG)" "$(ISO_STAGING_DIRECTORY)/limine.conf"
 
     cp -R "$(LIMINE_DIRECTORY)/." "$(ISO_STAGING_DIRECTORY)/boot/limine"
 
