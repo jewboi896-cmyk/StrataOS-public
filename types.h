@@ -6,6 +6,8 @@
 // Provides the primitive definitions
 #include <stdint.h>
 
+#include <uchar.h>
+
 // Core and Null Definitions
 typedef void VOID;
 typedef void* PVOID;
@@ -165,25 +167,26 @@ typedef I32* PSTATUS;
 #define STATUS_SEVERITY_INFO 0x1U
 #define STATUS_SEVERITY_WARNING 0x2U
 #define STATUS_SEVERITY_ERROR 0x3U
-#define STATUS_CORE 0x00U
-#define STATUS_MMU 0x01U
-#define STATUS_SCHED 0x02U
-#define STATUS_IPC 0x03U
-#define STATUS_FILESYS 0x04U
-#define STATUS_DRIVER 0x05U
-#define STATUS_NETWORK 0x06U
-#define STATUS_SYSTEM 0x07U
-#define STATUS_SECURITY 0x08U
-#define STATUS_LOADER 0x09U /* lib and driver modules */
-#define STATUS_INTERRUPT 0x0AU
-#define STATUS_TIMER 0x0BU
-#define STATUS_IO 0x0CU
+#define STRATA_CORE 0x00U
+#define STRATA_MMU 0x01U
+#define STRATA_SCHED 0x02U
+#define STRATA_IPC 0x03U
+#define STRATA_FILESYS 0x04U
+#define STRATA_DRIVER 0x05U
+#define STRATA_NETWORK 0x06U
+#define STRATA_SYSTEM 0x07U
+#define STRATA_SECURITY 0x08U
+#define STRATA_LOADER 0x09U /* lib and driver modules */
+#define STRATA_INTERRUPT 0x0AU
+#define STRATA_TIMER 0x0BU
+#define STRATA_IO 0x0CU
 
 static inline STATUS MAKE_STATUS(const U32 severity, const U32 status_level, const U32 code) {
   const U32 value = ((severity & 0x3U) << 30U) | ((status_level & 0x3FU) << 24U) | (code & 0xFFFFFFU);
   return (STATUS) value;
 } 
 
+// Right now, warnings are treated the same as errors. this may change in the future
 static inline BOOL STATUS_OK(const STATUS status) { return status >= 0; }
 static inline BOOL STATUS_FAILED(const STATUS status) { return status < 0; }
 static inline U32 STATUS_SEVERITY(const STATUS status) { return ((U32) status >> 30U) & 0x3U;}
