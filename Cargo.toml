@@ -2,7 +2,7 @@
 name = "strata-os-types"
 version = "0.1.0"
 edition = "2024"
-rust-version = "1.100.0"
+rust-version = "1.100.1"
 description = "Core type definitions for StrataOS (Rust port of types.h / types.hpp)"
 license = "Apache-2.0"
 publish = false
