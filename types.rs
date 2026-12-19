@@ -168,6 +168,10 @@ mod strataOS_types {
     pub type PSTR = *mut STR;
     pub type CSTR = *const c_char;
     pub type PCSTR = *mut CSTR;
+    pub type WSTR = *mut u16; // wide string
+    pub type PWSTR = *mut WSTR;
+    pub type CWSTR = *const u16; // constant string
+    pub type PCWSTR = *mut CWSTR;
   }
 
   pub use self::string_types::*;
