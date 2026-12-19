@@ -223,7 +223,7 @@ iso: kernel directories
 
 # Normal execution path
 run: iso
-    $(QEMU) $(QEMU_FLAGS) -cdrom "$(ISO_IMAGE)"
+    $(QEMU) $(QEMU_FLAGS) -cdrom -serial stdio "$(ISO_IMAGE)"
 
 # QEMU execution with GDB debugging interface enabled
 # -s opens server on TCP port 1234
