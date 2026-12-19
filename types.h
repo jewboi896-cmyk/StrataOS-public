@@ -126,7 +126,7 @@ typedef const char16_t** PCWSTR;
 typedef PVOID HANDLE;
 typedef HANDLE* PHANDLE;
 
-#define INVALID_HANDLE (HANDLE(IPTR)(-1))
+#define INVALID_HANDLE ((HANDLE)(IPTR)(-1))
 static inline BOOL IS_VALID_HANDLE(const HANDLE handle) { return handle != NPTR && handle != INVALID_HANDLE; }
 
 #define STRATA_DECLARE_HANDLE(name) typedef struct name##__ *name, **P##name
