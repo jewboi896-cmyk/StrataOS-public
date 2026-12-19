@@ -110,7 +110,7 @@ typedef intptr_t* PIPTR;
 // This also makes the FFI easier between C and the other languages in this OS
 typedef char* NSTR; // narrow
 typedef char** PNSTR;
-// Note: char8_t isnt the same as Rust's u8* or C++ char8_t so cast at the border if/when needed
+// Note: char8_t isnt the same as Rust's u8* so cast at the border if/when needed
 typedef char8_t* U8STR;
 typedef char8_t** PU8STR;
 typedef const char8_t* CU8STR;
@@ -126,7 +126,7 @@ typedef const char16_t** PCWSTR;
 typedef PVOID HANDLE;
 typedef HANDLE* PHANDLE;
 
-#define INVALID_HANDLE ((HANDLE)(IPTR) - 1)
+#define INVALID_HANDLE (HANDLE(IPTR)(-1))
 static inline BOOL IS_VALID_HANDLE(const HANDLE handle) { return handle != NPTR && handle != INVALID_HANDLE; }
 
 #define STRATA_DECLARE_HANDLE(name) typedef struct name##__ *name, **P##name
